@@ -40,7 +40,7 @@ export function UsersAdmin({ rows }: { rows: AllowedRow[] }) {
           <h3 className="text-sm font-semibold">Add company emails to the allowlist</h3>
           <p className="muted mb-2 text-xs">One per line: <code>email, role, Full Name, Team</code>. Role, name and team are optional. Roles: {ROLES.join(", ")}.</p>
           <textarea className="input min-h-28 font-mono text-xs" value={bulk} onChange={(e) => setBulk(e.target.value)}
-            placeholder={"ravi.k@kyrossemi.com, rtl_engineer, Ravi Kumar, RTL Design\nanita.s@kyrossemi.com, dv_engineer, Anita S, SoC Verification\nlead@kyrossemi.com, lead"} />
+            placeholder={"ravi.k@kyros-semi.com, rtl_engineer, Ravi Kumar, RTL Design\nanita.s@kyros-semi.com, dv_engineer, Anita S, SoC Verification\nlead@kyros-semi.com, lead"} />
           <div className="mt-2 flex items-center gap-2">
             <span className="muted text-xs">Default role</span>
             <select className="input w-auto py-1 text-xs" value={defRole} onChange={(e) => setDefRole(e.target.value as AppRole)}>

@@ -35,7 +35,7 @@ export function LoginForm({ next }: { next?: string }) {
         <form action={pwAction} className="space-y-4">
           <input type="hidden" name="next" value={next ?? "/dashboard"} />
           <div><label className="label" htmlFor="email">Company email</label>
-            <input className="input" id="email" name="email" type="email" autoComplete="email" required placeholder="name@kyrossemi.com" /></div>
+            <input className="input" id="email" name="email" type="email" autoComplete="email" required placeholder="name@kyros-semi.com" /></div>
           <div>
             <div className="flex items-center justify-between"><label className="label" htmlFor="password">Password</label>
               <Link href="/forgot-password" className="link mb-1 text-xs">Forgot password?</Link></div>
@@ -47,7 +47,7 @@ export function LoginForm({ next }: { next?: string }) {
       ) : (
         <form action={linkAction} className="space-y-4">
           <div><label className="label" htmlFor="email2">Company email</label>
-            <input className="input" id="email2" name="email" type="email" autoComplete="email" required placeholder="name@kyrossemi.com" /></div>
+            <input className="input" id="email2" name="email" type="email" autoComplete="email" required placeholder="name@kyros-semi.com" /></div>
           <Alert state={linkState} />
           <button className="btn-primary w-full" disabled={linkPending}>{linkPending ? "Sending…" : "Email me a sign-in link"}</button>
         </form>
