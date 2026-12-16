@@ -87,7 +87,7 @@ Supabase → **Authentication → URL Configuration**:
 - **Backups**: the free plan has no downloadable automatic backups. Once a week run, from any PC with Node installed:
   `npx supabase db dump --db-url "<Session pooler connection string>" -f backup.sql`
   (copy the **Session pooler** string from Supabase → **Connect**, and put your database password in it), then keep the file on a company drive. Download important attachments from Storage the same way if needed. (Supabase Pro adds daily backups if you upgrade later.)
-- **Overdue reminders** run automatically every day at 09:00 IST (pg_cron). If Supabase → Database → Extensions shows `pg_cron` disabled, enable it and re-run the last block of `setup_all_in_one.sql`.
+- **Overdue reminders** run automatically every day at 09:00 IST (pg_cron). If Supabase → Database → Extensions shows `pg_cron` disabled, enable it and re-run the "Daily overdue reminders" pg_cron block of `setup_all_in_one.sql`.
 - **Storage**: 1 GB total on free. Ask engineers to attach compressed logs and screenshots rather than full FSDB/VCD dumps. Max file size is set in Admin Console → Application settings (≤ 50 MB).
 - **Later**: if KYROS uses Microsoft Entra ID / Google Workspace, Supabase supports SSO on paid plans; the allowlist and roles keep working.
 
