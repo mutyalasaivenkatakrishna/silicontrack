@@ -31,10 +31,10 @@ That's the only time you touch SQL. Everyone else is added from the Admin Consol
 
 ## Step 4 — Turn on email sending (Resend)
 1. https://resend.com → sign up (free).
-2. **Domains → Add domain**. Use a subdomain such as `mail.kyrossemi.com`. Resend shows 3–4 DNS records; ask KYROS IT to add them. Wait until the domain shows **Verified**.
+2. **Domains → Add domain**. Use a subdomain such as `mail.kyros-semi.com`. Resend shows 3–4 DNS records; ask KYROS IT to add them. Wait until the domain shows **Verified**.
 3. **API Keys → Create API key** (Sending access). Copy it.
 4. In Supabase: **Authentication → Emails → SMTP Settings → Enable custom SMTP**:
-   - Sender email: `silicontrack@mail.kyrossemi.com` · Sender name: `SiliconTrack`
+   - Sender email: `silicontrack@mail.kyros-semi.com` · Sender name: `SiliconTrack`
    - Host `smtp.resend.com` · Port `465` · Username `resend` · Password = the Resend API key
    - Save.
 5. **Authentication → Rate Limits**: set "emails sent per hour" to about 60.
@@ -65,7 +65,7 @@ Supabase → **Project Settings → API keys** (or the **Connect** button). Note
    SUPABASE_SERVICE_ROLE_KEY     = (step 6)
    NEXT_PUBLIC_SITE_URL          = https://<your-project>.vercel.app
    RESEND_API_KEY                = (step 4, optional – emails for notifications)
-   EMAIL_FROM                    = SiliconTrack <silicontrack@mail.kyrossemi.com>
+   EMAIL_FROM                    = SiliconTrack <silicontrack@mail.kyros-semi.com>
    ```
 4. **Deploy**. Copy the URL Vercel gives you; if it differs from what you typed, fix `NEXT_PUBLIC_SITE_URL` and **Redeploy**.
 
@@ -78,7 +78,7 @@ Supabase → **Authentication → URL Configuration**:
 1. Open the site → **Activate your account** → your admin email + a password.
 2. Click the verification link in your inbox → you land on the dashboard as **Admin**.
 3. **Admin Console → Users & allowlist**: paste engineers, one per line:
-   `ravi.k@kyrossemi.com, rtl_engineer, Ravi Kumar, RTL Design`
+   `ravi.k@kyros-semi.com, rtl_engineer, Ravi Kumar, RTL Design`
    Roles: `admin`, `lead`, `dv_engineer`, `rtl_engineer`, `pd_engineer`.
 4. **Projects → New project**, add IPs and modules (e.g. USB2 → USB Protocol Layer → Packet Assembler).
 5. Send engineers the site link and tell them to click **Activate your account**.
